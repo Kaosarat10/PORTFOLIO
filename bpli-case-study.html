@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BPLI Data Analytics Programme | Kaosarat Ibrahim</title>
+<meta name="description" content="A 12-week blended data analytics programme designed for 1,000 young adults across Nigeria: curriculum architecture, assessment alignment and a developed digital module.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#191919;--paper:#f7f6f3;--muted:#5f5f5f;--line:#dedbd5;--red:#ad2929;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:1080px;margin:auto;padding:0 26px}
+.narrow{max-width:720px}
+header.site{position:sticky;top:0;background:#f7f6f3ee;backdrop-filter:blur(10px);z-index:5;border-bottom:1px solid var(--line)}
+header.site .wrap{height:64px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-size:20px;font-weight:800;letter-spacing:-1px;text-decoration:none}
+.brand span{color:var(--red)}
+.top-links{display:flex;gap:24px;font-size:14px}
+.top-links a{text-decoration:none;color:#444}
+.top-links a:hover{color:var(--red)}
+.hero{padding:72px 0 40px}
+.hero h1{font-size:clamp(34px,5.6vw,60px);line-height:1.04;letter-spacing:-2.5px;margin:0 0 22px;max-width:880px}
+.hero .lead{font-size:18px;color:#3b3b3b;max-width:660px;margin:0 0 34px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:2px solid var(--ink);margin:0}
+.facts div{padding:16px 18px 16px 0}
+.facts dt{font-size:13px;color:var(--muted);font-weight:500}
+.facts dd{margin:4px 0 0;font-size:15px;font-weight:700;line-height:1.45}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 44px}
+.btn{display:inline-block;background:var(--ink);color:#fff;padding:14px 22px;border:1px solid var(--ink);border-radius:3px;font-size:14px;font-weight:700;text-decoration:none}
+.btn:hover{background:var(--red);border-color:var(--red)}
+.btn.light{background:transparent;color:var(--ink)}
+.btn.light:hover{color:#fff}
+section.block{padding:64px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,4vw,40px);letter-spacing:-1.6px;line-height:1.12;margin:0 0 20px}
+.prose p,.prose li{font-size:17px;max-width:68ch}
+.prose p{margin:0 0 16px}
+.prose ul{padding-left:20px;margin:0 0 16px}
+.prose li{margin-bottom:6px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.considerations{border-left:3px solid var(--red);padding:2px 0 2px 22px}
+.considerations h3{font-size:17px;margin:0 0 10px}
+.considerations ul{margin:0;padding-left:18px}
+.considerations li{font-size:15px;margin-bottom:6px}
+.step{padding:44px 0;border-top:1px solid var(--line)}
+.step:first-of-type{border-top:0;padding-top:12px}
+.step-head{display:flex;gap:16px;align-items:baseline;margin-bottom:14px}
+.n{flex:none;width:34px;height:34px;border-radius:50%;background:var(--red);color:#fff;font-weight:800;font-size:15px;display:grid;place-items:center;transform:translateY(5px)}
+.step h3{font-size:clamp(22px,3vw,28px);letter-spacing:-1px;line-height:1.2;margin:0}
+.step .prose{margin-left:50px}
+.figs{margin:22px 0 0 50px;display:grid;gap:26px}
+.fig{margin:0}
+.fig.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fig.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.fig figcaption{grid-column:1/-1;font-size:14px;color:var(--muted);margin-top:10px}
+.shot{display:block;width:100%;padding:0;border:1px solid var(--line);background:#fff;border-radius:4px;overflow:hidden;cursor:zoom-in;max-height:440px;position:relative;text-align:left}
+.shot::after{content:"View full size";position:absolute;right:10px;bottom:10px;background:var(--ink);color:#fff;font-size:12px;font-weight:700;padding:6px 10px;border-radius:3px;opacity:0;transition:opacity .15s}
+.shot:hover::after,.shot:focus-visible::after{opacity:1}
+.shot img{display:block;width:100%;height:auto}
+.shot.tall::before{content:"";position:absolute;left:0;right:0;bottom:0;height:70px;background:linear-gradient(to bottom,transparent,#ffffffe6)}
+.outcome{background:#202020;color:#fff;border-radius:5px;padding:40px;margin-top:26px}
+.outcome h2{color:#fff}
+.outcome p{font-size:17px;max-width:66ch;margin:0 0 14px;color:#e8e8e8}
+table.deliv{width:100%;border-collapse:collapse;margin-top:28px;font-size:15px}
+table.deliv th,table.deliv td{text-align:left;padding:14px 16px 14px 0;border-top:1px solid var(--line);vertical-align:top}
+table.deliv th{width:34%;font-weight:700}
+table.deliv td{color:#3b3b3b}
+.note{font-size:15px;color:var(--muted);max-width:68ch;margin-top:18px}
+.role{font-size:17px;max-width:70ch}
+.role strong{display:block;margin-bottom:6px}
+footer{border-top:1px solid var(--line);padding:46px 0 60px}
+footer p{margin:0 0 14px;font-size:17px}
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(1200px,96vw);width:96vw;max-height:94vh}
+dialog.lb::backdrop{background:#000000d9}
+.lb-box{background:#fff;border-radius:6px;max-height:94vh;overflow:auto}
+.lb-box img{display:block;width:100%;height:auto}
+.lb-close{position:sticky;top:0;float:right;margin:10px;background:var(--ink);color:#fff;border:0;border-radius:3px;padding:10px 16px;font:700 14px Inter,Arial,sans-serif;cursor:pointer;z-index:2}
+@media(max-width:860px){
+ .facts{grid-template-columns:1fr 1fr}
+ .two{grid-template-columns:1fr;gap:28px}
+ .fig.pair,.fig.trio{grid-template-columns:1fr}
+ .step .prose,.figs{margin-left:0}
+ .top-links a.hide-sm{display:none}
+ .outcome{padding:26px}
+ .shot{max-height:360px}
+}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+ <a class="brand" href="index.html">Kaosarat<span>.</span></a>
+ <nav class="top-links" aria-label="Case study"><a href="index.html#work">All work</a><a class="hide-sm" href="#outcome">Outcome</a><a href="index.html#contact">Contact</a></nav>
+</div></header>
+
+<main>
+<div class="wrap">
+<div class="hero">
+ <h1>Designing a 12-week blended data analytics programme for 1,000 young adults</h1>
+ <p class="lead">A complete programme design for BridgePoint Learning Initiative: curriculum architecture, assessment alignment, blended delivery and one fully developed digital learning module.</p>
+ <dl class="facts">
+  <div><dt>Organisation</dt><dd>BridgePoint Learning Initiative (BPLI)</dd></div>
+  <div><dt>Role</dt><dd>Instructional Design Associate</dd></div>
+  <div><dt>Delivery model</dt><dd>12-week blended programme</dd></div>
+  <div><dt>Tools</dt><dd>Articulate Rise 360, ChatGPT and Gemini</dd></div>
+ </dl>
+ <div class="cta"><a class="btn" href="business-questions-module.html">Try the learning module</a><a class="btn light" href="#artifacts-start">See the process</a></div>
+ <figure class="fig "><button type="button" class="shot" data-full="bpli-01-deliverables-overview.webp" aria-label="Open larger view: Covers of the five project deliverables side by side"><img src="bpli-01-deliverables-overview.webp" alt="Covers of the five project deliverables side by side" loading="lazy"></button><figcaption>The five deliverables: programme proposal, curriculum design and alignment, storyboard, Rise 360 content script, and development record and handover.</figcaption></figure>
+</div>
+</div>
+
+<section class="block" id="challenge"><div class="wrap">
+ <div class="two">
+  <div class="prose">
+   <h2>The challenge</h2>
+   <p>BPLI needed to prepare 1,000 unemployed and underemployed young adults across Nigeria for entry-level data analytics roles. Participants came with different educational backgrounds and levels of digital confidence, and some relied mainly on smartphones. Computers, steady electricity and affordable internet were not guaranteed.</p>
+   <p>Employer partners had also raised concerns that graduates could not apply technical knowledge to real workplace tasks. That feedback had not yet been validated through a formal needs analysis, so I treated it as an assumption to test.</p>
+   <p>The design problem: move learners from no prior knowledge to practical analytical competence and workplace readiness in 12 weeks, in a way that every participant could access.</p>
+  </div>
+  <div class="considerations">
+   <h3>What the design had to account for</h3>
+   <ul>
+    <li>No prior data analytics knowledge could be assumed.</li>
+    <li>Technical skills needed to build progressively.</li>
+    <li>Learning had to work across different levels of digital access.</li>
+    <li>Technical skills needed to connect to realistic workplace tasks.</li>
+    <li>Assessment had to give evidence of practical application.</li>
+    <li>Essential workplace skills had to develop alongside technical ones.</li>
+   </ul>
+  </div>
+ </div>
+ <div style="margin-top:34px"><figure class="fig "><button type="button" class="shot" data-full="bpli-02-programme-context.webp" aria-label="Open larger view: Programme context and learner profile section of the proposal"><img src="bpli-02-programme-context.webp" alt="Programme context and learner profile section of the proposal" loading="lazy"></button><figcaption>Programme context and learner profile, from the proposal.</figcaption></figure></div>
+</div></section>
+
+<section class="block" id="process"><div class="wrap">
+ <h2 id="artifacts-start">The process</h2>
+ <p class="prose" style="margin:0 0 20px"><span style="font-size:17px;color:#3b3b3b">Seven stages, from outcomes to handover. Select any screenshot to see it full size.</span></p>
+ <section class="step" id="step-1"><div class="step-head"><span class="n" aria-hidden="true">1</span><h3>Set the outcomes before the content</h3></div><div class="prose"><p>I started from the business goal: prepare 1,000 participants for entry-level data analytics roles, with evidence that they can do the work. From that goal I set seven instructional goals, from framing a business problem as a measurable question to applying essential workplace skills.</p><p>I used backward design. Define the workplace performance, decide what evidence proves it, then build the learning that prepares people for that evidence. Bloom’s Taxonomy shaped the objectives and moved assessment expectations from understanding towards application, analysis and creation.</p></div><div class="figs"><figure class="fig "><button type="button" class="shot" data-full="bpli-03-goals.webp" aria-label="Open larger view: Programme goals section of the proposal, showing the business goal and seven instructional goals"><img src="bpli-03-goals.webp" alt="Programme goals section of the proposal, showing the business goal and seven instructional goals" loading="lazy"></button><figcaption>The business goal and seven instructional goals, from the programme proposal.</figcaption></figure><figure class="fig "><button type="button" class="shot" data-full="bpli-04-backward-design.webp" aria-label="Open larger view: Three-stage diagram: workplace performance, assessment evidence, learning experiences"><img src="bpli-04-backward-design.webp" alt="Three-stage diagram: workplace performance, assessment evidence, learning experiences" loading="lazy"></button><figcaption>The backward design approach behind the programme.</figcaption></figure></div></section><section class="step" id="step-2"><div class="step-head"><span class="n" aria-hidden="true">2</span><h3>Architect the learning journey</h3></div><div class="prose"><p>The 12 weeks run in four phases, each one building on the last: Foundation (Weeks 1–3), Core Skills (4–7), Applied Practice (8–10), and Capstone and Transition (11–12).</p><p>Three capstones at Weeks 4, 8 and 12 act as progression checkpoints rather than end-of-programme exams. Each one asks learners to combine what they have learned and apply it to a workplace scenario.</p></div><div class="figs"><figure class="fig "><button type="button" class="shot" data-full="bpli-05-learning-journey.webp" aria-label="Open larger view: The four-phase learning journey diagram with week ranges"><img src="bpli-05-learning-journey.webp" alt="The four-phase learning journey diagram with week ranges" loading="lazy"></button><figcaption>The four-phase learning journey, from the curriculum design document.</figcaption></figure><figure class="fig "><button type="button" class="shot" data-full="bpli-06-capstone-structure.webp" aria-label="Open larger view: Capstone project structure for Weeks 4, 8 and 12"><img src="bpli-06-capstone-structure.webp" alt="Capstone project structure for Weeks 4, 8 and 12" loading="lazy"></button><figcaption>Capstone structure across the three checkpoints.</figcaption></figure></div></section><section class="step" id="step-3"><div class="step-head"><span class="n" aria-hidden="true">3</span><h3>Turn the architecture into a curriculum</h3></div><div class="prose"><p>I mapped the journey into 12 weeks and 24 modules. For each module I defined learning objectives, the essential skills it develops, the assessment, and which of the seven programme outcomes it supports.</p><p>Essential skills for work (communication, problem-solving, collaboration, professionalism, accuracy and confidentiality) run through the whole technical pathway instead of sitting in a separate introduction. Learners communicate findings, document their work and explain recommendations as they go.</p></div><div class="figs"><figure class="fig pair"><button type="button" class="shot" data-full="bpli-07a-curriculum-map-weeks.webp" aria-label="Open larger view: Week-by-week curriculum map, first half"><img src="bpli-07a-curriculum-map-weeks.webp" alt="Week-by-week curriculum map, first half" loading="lazy"></button><button type="button" class="shot" data-full="bpli-07b-curriculum-map-weeks.webp" aria-label="Open larger view: Week-by-week curriculum map, second half"><img src="bpli-07b-curriculum-map-weeks.webp" alt="Week-by-week curriculum map, second half" loading="lazy"></button><figcaption>The week-by-week curriculum map, with objectives, essential skills, assessments and outcome codes.</figcaption></figure><figure class="fig "><button type="button" class="shot" data-full="bpli-08-essential-skills.webp" aria-label="Open larger view: Essential skills progression table"><img src="bpli-08-essential-skills.webp" alt="Essential skills progression table" loading="lazy"></button><figcaption>How each essential skill deepens across the phases.</figcaption></figure><figure class="fig "><button type="button" class="shot" data-full="bpli-09-assessment-alignment.webp" aria-label="Open larger view: Assessment and outcome alignment table"><img src="bpli-09-assessment-alignment.webp" alt="Assessment and outcome alignment table" loading="lazy"></button><figcaption>Assessment types, timing, Bloom’s levels and the outcomes each one evidences.</figcaption></figure></div></section><section class="step" id="step-4"><div class="step-head"><span class="n" aria-hidden="true">4</span><h3>Design for how learners can actually access it</h3></div><div class="prose"><p>Participants could not all count on a computer, steady power or affordable data, so I designed a blended model: weekend live sessions of two hours, weekday self-paced learning, and in-person hub sessions in the capstone weeks. Recordings are available within 24 hours, and downloadable resources support learners with limited connectivity.</p><p>Hub locations are marked as to be confirmed through needs analysis. I did not invent them.</p></div><div class="figs"><figure class="fig "><button type="button" class="shot" data-full="bpli-10-blended-delivery.webp" aria-label="Open larger view: Blended learning approach section of the proposal"><img src="bpli-10-blended-delivery.webp" alt="Blended learning approach section of the proposal" loading="lazy"></button><figcaption>The blended delivery model, from the proposal.</figcaption></figure><figure class="fig "><button type="button" class="shot" data-full="bpli-11-accessibility.webp" aria-label="Open larger view: Accessibility and participant support table"><img src="bpli-11-accessibility.webp" alt="Accessibility and participant support table" loading="lazy"></button><figcaption>Each identified barrier paired with a design response.</figcaption></figure></div></section><section class="step" id="step-5"><div class="step-head"><span class="n" aria-hidden="true">5</span><h3>Storyboard a module before building it</h3></div><div class="prose"><p>I developed Week 1, Module 2, <em>Business Questions, Metrics and the Analysis Plan</em>, as a self-paced module for beginners. It has five learning objectives, and every lesson and assessment item maps to one of them.</p><p>The storyboard covers 13 screens across nine lessons. For each screen it specifies on-screen text, narration, visual direction, interaction, accessibility notes, knowledge checks, and the assessment questions with answers and feedback.</p></div><div class="figs"><figure class="fig "><button type="button" class="shot" data-full="bpli-12-storyboard-overview.webp" aria-label="Open larger view: First page of the digital learning design document"><img src="bpli-12-storyboard-overview.webp" alt="First page of the digital learning design document" loading="lazy"></button><figcaption>Module overview: objectives, duration and position in the curriculum.</figcaption></figure><figure class="fig "><button type="button" class="shot" data-full="bpli-13-storyboard-screens.webp" aria-label="Open larger view: Screen-by-screen storyboard rows"><img src="bpli-13-storyboard-screens.webp" alt="Screen-by-screen storyboard rows" loading="lazy"></button><figcaption>Screen-by-screen storyboard rows.</figcaption></figure></div></section><section class="step" id="step-6"><div class="step-head"><span class="n" aria-hidden="true">6</span><h3>Build the module</h3></div><div class="prose"><p>I turned the approved storyboard into a Rise 360 content script, written block by block and revised through three versions. Along the way I made specific calls to improve the learner experience:</p><ul><li>Separated narration from on-screen content so each reads cleanly.</li><li>Converted a table into separate text blocks so it reads well on a phone.</li><li>Added introductory text to lessons and Continue blocks to guide the sequence.</li><li>Removed a drag-and-drop activity that duplicated the assessment.</li><li>Built workplace scenarios, such as Fatima Bello’s falling sales, so concepts connect to real requests.</li></ul><p>The finished module has nine lessons, a Quick Check with feedback, a guided activity with a model answer, and a five-question graded assessment with a 60% pass mark. It takes about 12 minutes.</p></div><div class="figs"><figure class="fig pair"><button type="button" class="shot" data-full="bpli-14-module-opening.webp" aria-label="Open larger view: Opening screen of the module"><img src="bpli-14-module-opening.webp" alt="Opening screen of the module" loading="lazy"></button><button type="button" class="shot" data-full="bpli-15-lesson-problem-to-question.webp" aria-label="Open larger view: Lesson on turning a business problem into an analytical question"><img src="bpli-15-lesson-problem-to-question.webp" alt="Lesson on turning a business problem into an analytical question" loading="lazy"></button><figcaption>Opening screen and the lesson on turning a problem into an analytical question.</figcaption></figure><figure class="fig pair"><button type="button" class="shot" data-full="bpli-16-workplace-scenario.webp" aria-label="Open larger view: Fatima Bello workplace scenario lesson"><img src="bpli-16-workplace-scenario.webp" alt="Fatima Bello workplace scenario lesson" loading="lazy"></button><button type="button" class="shot" data-full="bpli-17-guided-activity.webp" aria-label="Open larger view: Guided activity with the five-part analysis plan and model answer"><img src="bpli-17-guided-activity.webp" alt="Guided activity with the five-part analysis plan and model answer" loading="lazy"></button><figcaption>The Fatima Bello scenario, and the guided activity with the five-part analysis plan.</figcaption></figure><figure class="fig trio"><button type="button" class="shot" data-full="bpli-18-knowledge-check-feedback.webp" aria-label="Open larger view: Quick Check question with feedback"><img src="bpli-18-knowledge-check-feedback.webp" alt="Quick Check question with feedback" loading="lazy"></button><button type="button" class="shot" data-full="bpli-19a-quiz-question-feedback.webp" aria-label="Open larger view: Graded assessment question with feedback"><img src="bpli-19a-quiz-question-feedback.webp" alt="Graded assessment question with feedback" loading="lazy"></button><button type="button" class="shot" data-full="bpli-19b-quiz-results.webp" aria-label="Open larger view: Assessment results screen"><img src="bpli-19b-quiz-results.webp" alt="Assessment results screen" loading="lazy"></button><figcaption>Quick Check feedback, a graded question, and the results screen.</figcaption></figure><figure class="fig "><button type="button" class="shot" data-full="bpli-20-module-structure.webp" aria-label="Open larger view: Module lesson navigation and progress bar"><img src="bpli-20-module-structure.webp" alt="Module lesson navigation and progress bar" loading="lazy"></button><figcaption>Lesson navigation and progress across the nine lessons. These module screens come from the rebuilt web version of the module.</figcaption></figure></div></section><section class="step" id="step-7"><div class="step-head"><span class="n" aria-hidden="true">7</span><h3>Verify, revise and hand over</h3></div><div class="prose"><p>I reviewed the storyboard, script and build against the learning objectives and checked that assessment questions covered Remember, Understand, Apply and Analyse. I updated the storyboard from Version 1 to Version 2 after the build so it matched what learners actually see, and confirmed that the proposal and curriculum use the same capstone schedule.</p><p>The handover record lists the deliverables, tools, design decisions, checks, and what remains: the other 23 modules, study notes, facilitator guides, weekly assignments and capstone briefs with rubrics. It also records the assumptions to validate before rollout (employer feedback, learner digital skills, hub locations, LMS selection and facilitator ratios) and recommends a pilot with 50 to 100 participants first.</p></div><div class="figs"><figure class="fig "><button type="button" class="shot" data-full="bpli-21-design-changes-log.webp" aria-label="Open larger view: Design changes log, Version 1 to Version 2"><img src="bpli-21-design-changes-log.webp" alt="Design changes log, Version 1 to Version 2" loading="lazy"></button><figcaption>Design changes log, storyboard Version 1 to Version 2.</figcaption></figure><figure class="fig "><button type="button" class="shot" data-full="bpli-22-script-corrections-log.webp" aria-label="Open larger view: Rise content script corrections log"><img src="bpli-22-script-corrections-log.webp" alt="Rise content script corrections log" loading="lazy"></button><figcaption>Corrections log from the Rise content script.</figcaption></figure><figure class="fig "><button type="button" class="shot" data-full="bpli-23-verification.webp" aria-label="Open larger view: Verification checklist from the development record"><img src="bpli-23-verification.webp" alt="Verification checklist from the development record" loading="lazy"></button><figcaption>The verification checklist.</figcaption></figure><figure class="fig "><button type="button" class="shot" data-full="bpli-25-handover-notes.webp" aria-label="Open larger view: Handover notes with assumptions, outstanding work and next steps"><img src="bpli-25-handover-notes.webp" alt="Handover notes with assumptions, outstanding work and next steps" loading="lazy"></button><figcaption>Handover notes: assumptions, outstanding work and recommended next steps.</figcaption></figure></div></section>
+</div></section>
+
+<section class="block" id="outcome"><div class="wrap">
+ <div class="outcome">
+  <h2>The outcome</h2>
+  <p>The assignment produced a complete programme design package and one developed, published self-paced digital learning module.</p>
+  <p>The proposal sets the strategy, delivery structure, goals and evaluation approach. The curriculum turns those goals into a sequenced 12-week pathway. The storyboard and content script specify the module precisely enough to build from, and the handover separates what is finished from what is needed for implementation.</p>
+  <p>The programme’s employment, completion and assessment targets are defined as measures of future success. They are not reported as achieved results, because the assignment did not include a programme rollout.</p>
+ </div>
+ <table class="deliv">
+  <caption class="note" style="text-align:left;caption-side:top;margin:30px 0 4px;color:var(--ink);font-size:18px;font-weight:700">Deliverables</caption>
+  <tbody>
+   <tr><th scope="row">Programme proposal</th><td>Defined programme goals, instructional strategy, delivery and evaluation.</td></tr>
+   <tr><th scope="row">Curriculum design and alignment</th><td>Established the learning sequence, outcomes, assessments and progression.</td></tr>
+   <tr><th scope="row">Digital learning design document</th><td>Specified the storyboard, screen content and instructional interactions.</td></tr>
+   <tr><th scope="row">Rise 360 content script</th><td>Translated the storyboard into implementation-ready build instructions.</td></tr>
+   <tr><th scope="row">Development record and handover</th><td>Documented design decisions, verification, limitations and next steps.</td></tr>
+  </tbody>
+ </table>
+ <div style="margin-top:34px"><figure class="fig "><button type="button" class="shot" data-full="bpli-24-deliverables-table.webp" aria-label="Open larger view: Deliverables tracking table from the development record"><img src="bpli-24-deliverables-table.webp" alt="Deliverables tracking table from the development record" loading="lazy"></button><figcaption>Deliverables and completion status, from the development record.</figcaption></figure></div>
+ <p class="note">The module was originally built in Articulate Rise 360. The Rise link has since expired, so the learning module linked here is a rebuild that follows the Version 3 content script block by block.</p>
+ <div class="cta"><a class="btn" href="business-questions-module.html">Try the learning module</a></div>
+ <div class="role"><strong>My contribution</strong>Programme-level instructional design, backward design, curriculum architecture, learning objective development, assessment alignment, blended learning design, storyboard development, Rise 360 content development, quality assurance and technical handover.</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <p>Want to talk about a learning programme or a role? I’d like to hear from you.</p>
+ <div class="cta" style="margin:0"><a class="btn" href="mailto:kaosaratibrahim001@gmail.com">Email me</a><a class="btn light" href="https://www.linkedin.com/in/kaosarat-ibrahim/">LinkedIn</a><a class="btn light" href="index.html#work">Back to all work</a></div>
+</div></footer>
+
+<dialog class="lb" id="lb" aria-label="Full-size image"><div class="lb-box"><button class="lb-close" type="button" id="lbc">Close</button><img id="lbi" alt=""></div></dialog>
+<script>
+(function(){
+ var d=document.getElementById('lb'),i=document.getElementById('lbi');
+ document.querySelectorAll('.shot').forEach(function(b){
+  var im=b.querySelector('img');
+  function chk(){if(im.naturalHeight/im.naturalWidth*b.clientWidth>440)b.classList.add('tall')}
+  if(im.complete)chk();else im.addEventListener('load',chk);
+  b.addEventListener('click',function(){i.src=b.dataset.full;i.alt=im.alt;d.showModal();d.querySelector('.lb-box').scrollTop=0});
+ });
+ document.getElementById('lbc').addEventListener('click',function(){d.close()});
+ d.addEventListener('click',function(e){if(e.target===d)d.close()});
+})();
+</script>
+</body>
+</html>
